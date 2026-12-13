@@ -33,6 +33,9 @@ Data is not included because of its size. Download "Online Retail II UCI" from K
 
 ## Files
 - notebooks/cohort_rfm_analysis.ipynb
-
+- sql/rfm_analysis.sql (RFM with CTEs and NTILE)
+- sql/cohort_retention.sql (cohort retention with CTEs)
+- churn_risk_list.csv (824 customers to win back)
+  
 ## How to Run
 Open the notebook in Colab, upload online_retail_II.xlsx, and run all cells.
