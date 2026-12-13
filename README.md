@@ -22,6 +22,7 @@ Data is not included because of its size. Download "Online Retail II UCI" from K
 
 ## Chart
 ![Cohort heatmap](cohort_heatmap.png)
+![Revenue by segment](revenue_by_segment.png)
 
 ## Recommendations
 1. Win-back campaign for 824 at-risk customers (£1.63M at stake), starting with the top 50 by spend.
