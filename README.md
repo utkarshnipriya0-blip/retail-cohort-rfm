@@ -17,7 +17,7 @@ Data is not included because of its size. Download "Online Retail II UCI" from K
 ## Key Findings
 - Champions are 25.2% of customers but drive 69.3% of revenue.
 - Champions + Loyal = 46% of customers and 83.7% of revenue.
-- About 20-30% of customers return in month 1.
+- Month-1 retention ranges from about 14% to 38% across cohorts, with the first cohort (Dec 2009) at 35%.
 - 824 customers are at risk, with about £1.63M of past revenue at stake.
 
 ## Chart
